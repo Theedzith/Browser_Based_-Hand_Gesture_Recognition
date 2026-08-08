@@ -36,3 +36,12 @@ A Naruto-themed browser demo that uses MediaPipe Hands to detect open-hand gestu
 - Use a modern browser with webcam support.
 - The first interaction (tap/click) may be required to unlock audio playback.
 - Serve the project via a local server if browser restrictions prevent webcam access from a file URL.
+
+## Run Locally
+
+If you need to run the demo from a local server, use one of these commands from the project folder:
+
+- Python 3: `python3 -m http.server 8000`
+- Node.js: `npx http-server .`
+
+Then open `http://localhost:8000` in your browser.
